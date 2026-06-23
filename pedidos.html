@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fazer Pedido</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+  <div class="logo">
+    <h1>CRJ Os Três Sabores</h1>
+  </div>
+
+  <nav>
+    <a href="index.html">Quem Somos</a>
+    <a href="pedidos.html">Pedidos</a>
+  </nav>
+
+</header>
+
+<section class="titulo">
+  <h2>Faça seu Pedido 💖</h2>
+</section>
+
+<!-- BOLOS -->
+<section class="categoria">
+
+  <h2>🎂 Bolos</h2>
+
+  <div class="produtos">
+
+    <div class="card">
+      <h3>Chocolate Belga</h3>
+      <p>R$ 59,90</p>
+      <button onclick="adicionarPedido('Chocolate Belga', 59.90)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Ninho com Morango</h3>
+      <p>R$ 59,90</p>
+      <button onclick="adicionarPedido('Ninho com Morango', 59.90)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Red Velvet</h3>
+      <p>R$ 59,90</p>
+      <button onclick="adicionarPedido('Red Velvet', 59.90)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Prestígio</h3>
+      <p>R$ 59,90</p>
+      <button onclick="adicionarPedido('Prestígio', 59.90)">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CUPCAKES -->
+<section class="categoria">
+
+  <h2>🧁 Cupcakes</h2>
+
+  <div class="produtos">
+
+    <div class="card">
+      <h3>Chocolate com Brigadeiro</h3>
+      <p>R$ 6,00</p>
+      <button onclick="adicionarPedido('Cupcake Chocolate', 6)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Morango com Ninho</h3>
+      <p>R$ 6,00</p>
+      <button onclick="adicionarPedido('Cupcake Morango', 6)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Oreo</h3>
+      <p>R$ 6,00</p>
+      <button onclick="adicionarPedido('Cupcake Oreo', 6)">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- DOCES -->
+<section class="categoria">
+
+  <h2>🍬 Doces</h2>
+
+  <div class="produtos">
+
+    <div class="card">
+      <h3>Brigadeiro Tradicional</h3>
+      <p>R$ 2,00</p>
+      <button onclick="adicionarPedido('Brigadeiro Tradicional', 2)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Beijinho</h3>
+      <p>R$ 2,00</p>
+      <button onclick="adicionarPedido('Beijinho', 2)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Brigadeiro Gourmet</h3>
+      <p>R$ 2,50</p>
+      <button onclick="adicionarPedido('Brigadeiro Gourmet', 2.5)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Bicho de Pé</h3>
+      <p>R$ 2,20</p>
+      <button onclick="adicionarPedido('Bicho de Pé', 2.2)">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SOBREMESAS -->
+<section class="categoria">
+
+  <h2>🍨 Sobremesas</h2>
+
+  <div class="produtos">
+
+    <div class="card">
+      <h3>Pavê de Ninho</h3>
+      <p>R$ 9,90</p>
+      <button onclick="adicionarPedido('Pavê de Ninho', 9.9)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Brownie com Sorvete</h3>
+      <p>R$ 12,90</p>
+      <button onclick="adicionarPedido('Brownie com Sorvete', 12.9)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Taça de Chocolate</h3>
+      <p>R$ 11,90</p>
+      <button onclick="adicionarPedido('Taça de Chocolate', 11.9)">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- SALGADOS -->
+<section class="categoria">
+
+  <h2>🥟 Salgados</h2>
+
+  <div class="produtos">
+
+    <div class="card">
+      <h3>Coxinha</h3>
+      <p>R$ 4,50</p>
+      <button onclick="adicionarPedido('Coxinha', 4.5)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Empada</h3>
+      <p>R$ 4,50</p>
+      <button onclick="adicionarPedido('Empada', 4.5)">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- KITS -->
+<section class="categoria">
+
+  <h2>🎁 Kits & Presentes</h2>
+
+  <div class="produtos">
+
+    <div class="card">
+      <h3>Caixa Docinhos</h3>
+      <p>R$ 44,90</p>
+      <button onclick="adicionarPedido('Caixa Docinhos', 44.9)">
+        Adicionar
+      </button>
+    </div>
+
+    <div class="card">
+      <h3>Kit Cupcake</h3>
+      <p>R$ 34,90</p>
+      <button onclick="adicionarPedido('Kit Cupcake', 34.9)">
+        Adicionar
+      </button>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CARRINHO -->
+<section class="carrinho">
+
+  <h2>🛒 Seu Pedido</h2>
+
+  <ul id="listaPedidos"></ul>
+
+  <h3 id="total">
+    Total: R$ 0,00
+  </h3>
+
+  <button class="whatsapp" onclick="enviarWhatsApp()">
+    Finalizar no WhatsApp
+  </button>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
